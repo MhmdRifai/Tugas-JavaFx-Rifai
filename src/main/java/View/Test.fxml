@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="650.0"
+            xmlns:fx="http://javafx.com/fxml/1"
+            xmlns="http://javafx.com/javafx/21"
+            fx:controller="Controller.TestController">
+   <children>
+      <!-- Input Fields -->
+      <Label layoutX="70.0" layoutY="50.0" text="ID Sensor" />
+      <TextField fx:id="txtIdSensor" layoutX="70.0" layoutY="74.0" prefHeight="25.0" prefWidth="100.0" />
+
+      <Label layoutX="190.0" layoutY="50.0" text="Nama Sensor" />
+      <TextField fx:id="txtNamaSensor" layoutX="190.0" layoutY="74.0" prefHeight="25.0" prefWidth="150.0" />
+
+      <Label layoutX="360.0" layoutY="50.0" text="Nilai" />
+      <TextField fx:id="txtNilai" layoutX="360.0" layoutY="74.0" prefHeight="25.0" prefWidth="100.0" />
+
+      <Label layoutX="480.0" layoutY="50.0" text="Satuan" />
+      <TextField fx:id="txtSatuan" layoutX="480.0" layoutY="74.0" prefHeight="25.0" prefWidth="100.0" />
+
+      <!-- Tombol Aksi -->
+      <Button layoutX="160.0" layoutY="120.0" mnemonicParsing="false"
+              onAction="#handleAddSensor" prefHeight="25.0" prefWidth="80.0" text="Add" />
+      <Button layoutX="260.0" layoutY="120.0" mnemonicParsing="false"
+              onAction="#handleEditSensor" prefHeight="25.0" prefWidth="80.0" text="Edit" />
+      <Button layoutX="360.0" layoutY="120.0" mnemonicParsing="false"
+              onAction="#handleDeleteSensor" prefHeight="25.0" prefWidth="80.0" text="Delete" />
+
+      <!-- TableView untuk menampilkan data sensor -->
+      <TableView fx:id="tvSensor" layoutX="70.0" layoutY="170.0" prefHeight="200.0" prefWidth="510.0">
+         <columns>
+            <TableColumn fx:id="colIdSensor" prefWidth="100.0" text="ID Sensor" />
+            <TableColumn fx:id="colNamaSensor" prefWidth="150.0" text="Nama Sensor" />
+            <TableColumn fx:id="colNilai" prefWidth="100.0" text="Nilai" />
+            <TableColumn fx:id="colSatuan" prefWidth="100.0" text="Satuan" />
+         </columns>
+      </TableView>
+   </children>
+</AnchorPane>
